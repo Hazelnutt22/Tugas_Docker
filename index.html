@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Profile Pribadi</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Courier New', monospace;
+            background: #1a1a1a;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+            position: relative;
+            overflow: hidden;
+        }
+
+        /* Dekorasi belakang */
+        .decoration {
+            position: absolute;
+            width: 400px;
+            height: 400px;
+            background: #4a90e2;
+            border-radius: 20px;
+            opacity: 0.1;
+            z-index: -1;
+        }
+
+        .decoration.top {
+            top: -150px;
+            left: -150px;
+            transform: rotate(45deg);
+        }
+
+        .decoration.bottom {
+            bottom: -150px;
+            right: -150px;
+            transform: rotate(45deg);
+        }
+
+        .main-container {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 40px;
+            margin-bottom: 60px;
+            position: relative;
+            z-index: 1;
+        }
+
+        /* Kartu ID */
+        .id-card {
+            background: white;
+            border: 3px solid #4a90e2;
+            border-radius: 15px;
+            padding: 30px;
+            width: 100%;
+            max-width: 450px;
+            box-shadow: 0 10px 40px rgba(74, 144, 226, 0.2);
+        }
+
+        .card-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 25px;
+            border-bottom: 1px dashed #ccc;
+            padding-bottom: 15px;
+        }
+
+        .card-title {
+            font-size: 28px;
+            font-weight: bold;
+            color: #000;
+            letter-spacing: 2px;
+        }
+
+        .card-logo {
+            font-size: 24px;
+        }
+
+        .card-id {
+            font-size: 12px;
+            color: #666;
+            text-align: right;
+            margin-right: 0;
+        }
+
+        .card-content {
+            display: flex;
+            gap: 30px;
+        }
+
+        .photo-section {
+            flex-shrink: 0;
+        }
+
+        .photo {
+            width: 120px;
+            height: 140px;
+            background: linear-gradient(135deg, #4a90e2 0%, #357abd 100%);
+            border: 3px solid #000;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-size: 60px;
+            color: white;
+        }
+
+        .info-section {
+            flex: 1;
+        }
+
+        .info-row {
+            margin-bottom: 14px;
+            display: flex;
+            align-items: flex-start;
+            gap: 15px;
+        }
+
+        .info-label {
+            font-weight: bold;
+            font-size: 13px;
+            color: #000;
+            min-width: 100px;
+        }
+
+        .info-value {
+            font-size: 13px;
+            color: #333;
+            border-bottom: 1px dotted #999;
+            flex: 1;
+            padding-bottom: 2px;
+        }
+
+        .footer-content {
+            text-align: center;
+            color: #999;
+            font-size: 12px;
+            margin-top: 15px;
+            padding-top: 15px;
+            border-top: 1px dashed #ccc;
+        }
+
+        /* Social Media */
+        .social {
+            text-align: center;
+            color: #999;
+            font-size: 14px;
+            position: relative;
+            z-index: 1;
+        }
+
+        @media (max-width: 768px) {
+            .main-container {
+                gap: 20px;
+                flex-direction: column;
+            }
+
+            .id-card {
+                padding: 20px;
+                max-width: 100%;
+            }
+
+            .card-content {
+                gap: 20px;
+            }
+
+            .card-title {
+                font-size: 24px;
+            }
+
+            .photo {
+                width: 100px;
+                height: 120px;
+            }
+
+            .info-label {
+                min-width: 80px;
+                font-size: 12px;
+            }
+
+            .info-value {
+                font-size: 12px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="decoration top"></div>
+    <div class="decoration bottom"></div>
+
+    <div class="main-container">
+        <div class="id-card">
+            <div class="card-header">
+                <div class="card-title">Hezeru</div>
+                <div style="text-align: right;">
+                    <div class="card-logo">👤</div>
+                    <div class="card-id">ID CARD<br>NO.20260331001</div>
+                </div>
+            </div>
+
+            <div class="card-content">
+                <div class="photo-section">
+                    <div class="photo">
+                        <img src="https://i.pinimg.com/736x/cf/d3/f6/cfd3f6ec2ecacc3398ab0769a3dbae18.jpg" alt="Photo" style="width: 100%; height: 100%; object-fit: cover;">
+                    </div>
+                </div>
+
+                <div class="info-section">
+                    <div class="info-row">
+                        <span class="info-label">Nama :</span>
+                        <span class="info-value">Afril</span>
+                    </div>
+
+                    <div class="info-row">
+                        <span class="info-label">Kelas :</span>
+                        <span class="info-value">XII RPL</span>
+                    </div>
+
+                    <div class="info-row">
+                        <span class="info-label">Sekolah :</span>
+                        <span class="info-value">SMK Antartika 1</span>
+                    </div>
+
+                    <div class="info-row">
+                        <span class="info-label">Passion :</span>
+                        <span class="info-value">Designer Graphics/GFX</span>
+                    </div>
+
+                    <div class="info-row">
+                        <span class="info-label">Tahun :</span>
+                        <span class="info-value">2026/2027</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-content">
+                Kartu ini menyertakan informasi pribadi resmi.
+            </div>
+        </div>
+    </div>
+
+    <div class="social">
+        @afril · Instagram
+    </div>
+</body>
+</html>
